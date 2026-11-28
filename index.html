@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="fr-CA">
 <head>
 <meta charset="utf-8">
@@ -487,7 +487,7 @@
     </div>
     <nav class="chips" aria-label="Filtres" data-i18n-aria="filters">
       <button class="chip" data-f="all" aria-pressed="true" data-i18n="c_all">Tous</button>
-      <button class="chip bf" data-f="bf" aria-pressed="false" data-i18n="c_bf"><span class='bolt'>⚡</span> Black Friday</button>
+      <button class="chip bf" data-f="bf" aria-pressed="false" data-i18n="c_bf"><span class='bolt'>⚡</span> Cyber Monday</button>
       <button class="chip hol" data-f="hol" aria-pressed="false" data-i18n="c_hol">🎄 Fêtes</button>
       <button class="chip" data-f="top" aria-pressed="false" data-i18n="c_top">Meilleur score</button>
       <button class="chip" data-f="flash" aria-pressed="false" data-i18n="c_flash">Ventes éclair</button>
@@ -510,7 +510,7 @@
 <main class="wrap wide">
   <!-- Black Friday banner: shown until the end of Cyber Monday (see BF_END); a tap opens the Black Friday filter -->
   <button class="bfbanner" id="bfbanner" type="button" hidden>
-    <span><b data-i18n="bfTitle"><span class='bolt'>⚡</span> Mode Black Friday à fond</b><small data-i18n="bfSub">Nouveaux deals Amazon.ca toute la journée, notés sur 100.</small></span>
+    <span><b data-i18n="bfTitle"><span class='bolt'>⚡</span> Mode Cyber Monday à fond</b><small data-i18n="bfSub">Nouveaux deals Amazon.ca toute la journée, notés sur 100.</small></span>
     <span class="go" data-i18n="bfGo">Voir les deals ›</span>
   </button>
   <!-- The hot score in one line, always visible (owner, 2026-11-02): tap = full explanation below -->
@@ -601,8 +601,8 @@ const I18N = {
     search: "Chercher un deal…", filters: "Filtres",
     c_all: "Tous", c_top: "Meilleur score", c_first: "Premier bas prix", c_flash: "Ventes éclair", c_new: "Nouveaux",
     c_gifts: "Idées cadeaux", c_u25: "Moins de 25$",
-    c_bf: "<span class='bolt'>⚡</span> Black Friday", c_hol: "🎄 Fêtes",
-    bfTitle: "<span class='bolt'>⚡</span> Mode Black Friday à fond", bfSub: "Nouveaux deals Amazon.ca toute la journée, notés sur 100.", bfGo: "Voir les deals ›",
+    c_bf: "<span class='bolt'>⚡</span> Cyber Monday", c_hol: "🎄 Fêtes",
+    bfTitle: "<span class='bolt'>⚡</span> Mode Cyber Monday à fond", bfSub: "Nouveaux deals Amazon.ca toute la journée, notés sur 100.", bfGo: "Voir les deals ›",
     c_u50: "Moins de 50$", c_u100: "Moins de 100$", c_lui: "Pour lui", c_elle: "Pour elle", c_enfants: "Enfants",
     c_ados: "Ados", c_maison: "Maison", c_gamers: "Gamers",
     legendAria: "Score SmartDeals : 1 flamme dès 80, 2 flammes dès 85, 3 flammes dès 90. Voir l'explication",
@@ -659,8 +659,8 @@ const I18N = {
     search: "Search deals…", filters: "Filters",
     c_all: "All", c_top: "Top score", c_first: "New all-time lows", c_flash: "Lightning deals", c_new: "New",
     c_gifts: "Gift ideas", c_u25: "Under $25",
-    c_bf: "<span class='bolt'>⚡</span> Black Friday", c_hol: "🎄 Holidays",
-    bfTitle: "<span class='bolt'>⚡</span> Full Black Friday mode", bfSub: "New Amazon.ca deals all day long, scored out of 100.", bfGo: "See the deals ›",
+    c_bf: "<span class='bolt'>⚡</span> Cyber Monday", c_hol: "🎄 Holidays",
+    bfTitle: "<span class='bolt'>⚡</span> Full Cyber Monday mode", bfSub: "New Amazon.ca deals all day long, scored out of 100.", bfGo: "See the deals ›",
     c_u50: "Under $50", c_u100: "Under $100", c_lui: "For him", c_elle: "For her", c_enfants: "Kids",
     c_ados: "Teens", c_maison: "Home", c_gamers: "Gamers",
     legendAria: "SmartDeals Score: 1 flame from 80, 2 flames from 85, 3 flames from 90. See the explanation",
@@ -814,8 +814,8 @@ const isNew = d => live(d) && Date.now() - new Date(d.posted) < NEW_HOURS * 3600
 const gift = who => d => (d.gift || []).includes(who);
 // Black Friday: every deal posted from Nov 20 (Quebec time) on; the banner runs through Cyber Monday
 const BF_START = new Date("2026-11-20T00:00:00-05:00"), BF_END = new Date("2026-12-01T00:00:00-05:00");
-// the card icon: every deal posted from Nov 20 through the end of next week (Sunday Nov 29)
-const BF_TAG_END = new Date("2026-11-30T00:00:00-05:00");
+// the card icon (renamed Cyber Monday on 2026-11-28, owner): every deal posted from Nov 20 through Cyber Monday (Nov 30)
+const BF_TAG_END = new Date("2026-12-01T00:00:00-05:00");
 const isBF = d => { const t = new Date(d.posted); return t >= BF_START && t < BF_TAG_END; };
 const FILTERS = {
   all: () => true,
@@ -832,7 +832,7 @@ const FILTERS = {
 let deals = [], filter = "all";
 function card(d) {
   const faded = d.dead || d.state !== "ok";
-  const tags = (isBF(d) && !faded ? `<span class="tag bf"><span class='bolt'>⚡</span> Black Friday</span>` : "")
+  const tags = (isBF(d) && !faded ? `<span class="tag bf"><span class='bolt'>⚡</span> Cyber Monday</span>` : "")
     + (d.dead ? `<span class="tag dead">${d.ends ? T.flashOver : T.dead}</span>`
       : d.state === "up" ? `<span class="tag off-tag">${T.up}</span>`
       : d.state === "out" ? `<span class="tag off-tag">${T.out}</span>` : "")
@@ -1088,3 +1088,4 @@ if (standalone) {
 </script>
 </body>
 </html>
+

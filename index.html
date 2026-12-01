@@ -452,6 +452,96 @@
   .social .fb { background: #1877f2; }
   .social .ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
   .social .th { background: #000; }
+  /* ===== Modern layer (owner, 2026-11-30: "a bit more professional and modern", same brand and colours) =====
+     Everything below only restyles (surfaces, shadows, radii, states): the layout, the sizes the page was
+     tuned with and the JavaScript are untouched. Delete this block to get the previous look back. */
+  :root { --bg: #e9f1f3; --card: #fff; --line: #e0e9ed; --soft: #eef4f6;
+          --sh-sm: 0 1px 2px rgba(15,23,42,.05), 0 2px 8px rgba(15,23,42,.04);
+          --sh-md: 0 2px 4px rgba(15,23,42,.05), 0 14px 30px rgba(15,23,42,.10);
+          --ease: cubic-bezier(.2,.7,.2,1); }
+  body { background: var(--bg) linear-gradient(180deg, #dcecef 0, var(--bg) 420px) no-repeat;
+         -webkit-font-smoothing: antialiased; letter-spacing: -.005em; }
+  :focus-visible { outline: 3px solid rgba(3,114,129,.45); outline-offset: 2px; }
+  .search input:focus-visible, .kw input:focus-visible { outline: 0; }
+
+  .top { background: rgba(255,255,255,.80); backdrop-filter: saturate(180%) blur(18px); -webkit-backdrop-filter: saturate(180%) blur(18px);
+         border-bottom: 1px solid rgba(15,23,42,.06); box-shadow: 0 6px 24px rgba(15,23,42,.05); }
+  .brand img { border-radius: 11px; box-shadow: 0 2px 8px rgba(3,114,129,.25); }
+  .brand small { color: #6b7a8c; }
+  .follow a { box-shadow: 0 2px 8px rgba(15,23,42,.16); transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
+  @media (hover: hover) { .follow a:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(15,23,42,.22); } }
+  .search input { background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--sh-sm);
+                  transition: border-color .2s, box-shadow .2s; }
+  .search input:focus { background: #fff; border-color: var(--teal); box-shadow: 0 0 0 4px rgba(3,114,129,.14); }
+  .lang { background: #fff; border-radius: 14px; box-shadow: var(--sh-sm); }
+  .lang button { border-radius: 11px; transition: background .2s, color .2s; }
+  .lang button[aria-pressed="true"] { box-shadow: 0 2px 6px rgba(3,114,129,.35); }
+
+  .chip { background: #fff; border: 1px solid var(--line); font-weight: 600; box-shadow: 0 1px 2px rgba(15,23,42,.04);
+          transition: border-color .2s, background .2s, color .2s, box-shadow .2s, transform .2s var(--ease); }
+  @media (hover: hover) { .chip:hover { border-color: var(--teal); color: var(--teal-dark); } .chip[aria-pressed="true"]:hover { color: #fff; } }
+  .chip:active { transform: scale(.96); }
+  .chip[aria-pressed="true"] { background: linear-gradient(180deg, #058194, var(--teal)); border-color: var(--teal);
+                               box-shadow: 0 3px 10px rgba(3,114,129,.35); }
+  .chip.bf { background: linear-gradient(135deg, #ffd91a, #ffb300); border: 1px solid rgba(0,0,0,.14); color: #1a1300; font-weight: 800;
+             box-shadow: 0 3px 10px rgba(255,179,0,.35); }
+  .chip.bf[aria-pressed="true"] { background: #0f172a; border-color: #0f172a; color: #ffd400; box-shadow: 0 3px 10px rgba(15,23,42,.35); }
+  .chip.hol { background: linear-gradient(180deg, #1a9148, #15803d); border-color: #15803d; box-shadow: 0 3px 10px rgba(21,128,61,.28); }
+  .chip.hol[aria-pressed="true"] { background: #0f5c2b; border-color: #0f5c2b; }
+
+  .bfbanner { border: 0; border-radius: 18px; background: linear-gradient(135deg, #ffd91a, #ffb300);
+              box-shadow: 0 10px 26px rgba(255,179,0,.34); transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
+  @media (hover: hover) { .bfbanner:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(255,179,0,.42); } }
+  .bfbanner:active { transform: scale(.99); }
+  .bfbanner b, .bfbanner small { color: #1a1300; }
+  .bfbanner .go { background: #0f172a; color: #ffd400; box-shadow: 0 3px 10px rgba(15,23,42,.3); }
+
+  .legendbar, .about, .promo { background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--sh-sm); }
+  .about[open] { box-shadow: var(--sh-md); }
+  .spot, .legend > div { background: var(--soft); }
+  .top5-head b { letter-spacing: -.01em; }
+  .t5 { background: linear-gradient(180deg, #fff, #eaf5f7); border: 1px solid rgba(3,114,129,.32); border-radius: 16px; box-shadow: var(--sh-sm);
+        transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .2s; }
+  @media (hover: hover) { a.t5:hover { background: linear-gradient(180deg, #fff, #e1f0f3); transform: translateY(-2px); box-shadow: var(--sh-md); border-color: var(--teal); } }
+  .t5-pic { border: 1px solid #edf2f5; }
+  .t5-rank { box-shadow: 0 2px 6px rgba(3,114,129,.4); }
+
+  .list { gap: 16px; padding-top: 16px; }
+  .deal { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 14px; box-shadow: var(--sh-sm);
+          transition: transform .25s var(--ease), box-shadow .25s var(--ease), border-color .2s;
+          animation: rise .45s var(--ease) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  @media (hover: hover) { a.deal:hover { transform: translateY(-3px); box-shadow: var(--sh-md); border-color: rgba(3,114,129,.28); } }
+  .deal.faded { background: #f3f7f8; box-shadow: none; }
+  .pic { border: 1px solid #edf2f5; border-radius: 14px; }
+  .pic img { transition: transform .35s var(--ease); }
+  @media (hover: hover) { a.deal:hover .pic img { transform: scale(1.04); } }
+  .name { font-weight: 700; letter-spacing: -.012em; color: #0b1324; }
+  .kind { color: #6b7a8c; font-weight: 500; }
+  .price { font-weight: 800; letter-spacing: -.025em; }
+  .tag { border-radius: 7px; letter-spacing: .4px; white-space: nowrap; }
+  @media (max-width: 340px) { .tag { font-size: .6rem; letter-spacing: .2px; padding: 3px 6px; } .tag.bf { font-size: .64rem; padding: 2px 6px; } }
+  .tag.bf { border: 0; background: #ffd400; color: #1a1300; box-shadow: 0 1px 0 rgba(0,0,0,.15); }
+  .tag.new { background: #dcfce7; }
+  .off { border-radius: 8px; background: linear-gradient(180deg, #f0305c, var(--red)); box-shadow: 0 2px 6px rgba(225,29,72,.3); }
+  .checked { font-weight: 600; }
+  .go { background: linear-gradient(180deg, #058194, var(--teal)); border-radius: 14px; font-weight: 800;
+        box-shadow: 0 6px 14px rgba(3,114,129,.28); transition: background .2s, box-shadow .2s, transform .2s var(--ease); }
+  @media (hover: hover) { a.deal:hover .go { background: linear-gradient(180deg, #037281, var(--teal-dark)); box-shadow: 0 8px 18px rgba(3,114,129,.36); } }
+  .deal.faded .go { background: #cbd5e1; box-shadow: none; }
+  .bfbanner .go { border-radius: 999px; }
+  .share { border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: var(--sh-sm); transition: background .2s, border-color .2s, transform .2s var(--ease); }
+  @media (hover: hover) { .share:hover { border-color: var(--teal); } }
+  .skeleton { border-radius: 20px; }
+
+  .cross { border-radius: 20px; background: linear-gradient(135deg, #048799, var(--teal-dark)); box-shadow: 0 10px 26px rgba(3,114,129,.28);
+           transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
+  @media (hover: hover) { .cross:hover { background: linear-gradient(135deg, #048799, var(--teal-dark)); transform: translateY(-2px); box-shadow: 0 14px 32px rgba(3,114,129,.36); } }
+  .bounties a { background: #fff; box-shadow: var(--sh-sm); transition: border-color .2s, transform .2s var(--ease); }
+  @media (hover: hover) { .bounties a:hover { border-color: var(--teal); transform: translateY(-1px); } }
+  .social a { box-shadow: 0 4px 12px rgba(15,23,42,.18); transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
+  @media (hover: hover) { .social a:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(15,23,42,.24); } }
+  footer { padding-top: 16px; }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>

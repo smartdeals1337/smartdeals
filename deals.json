@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:02:10-05:00",
+ "updated": "2026-12-05T00:17:10-05:00",
  "deals": [
   {
    "asin": "B0GP9JK4ZB",
@@ -1161,55 +1161,5 @@
    "dead": false
   }
  ],
- "recap": {
-  "kind": "am",
-  "at": "2026-12-04T10:02:29-05:00",
-  "items": [
-   {
-    "asin": "B0C549PZJC",
-    "name": "Sac fourre-tout Fit & Fresh",
-    "image": "https://m.media-amazon.com/images/I/81+BoHikvWL.jpg",
-    "price": 28.39,
-    "score": 87,
-    "link": "https://amazon.ca/dp/B0C549PZJC?tag=sonline02-20",
-    "name_en": "Fit & Fresh Metro Tote"
-   },
-   {
-    "asin": "B002SPYL7S",
-    "name": "Crème yeux Clinique",
-    "image": "https://m.media-amazon.com/images/I/61I3sKNyYWL.jpg",
-    "price": 57.4,
-    "score": 83,
-    "link": "https://amazon.ca/dp/B002SPYL7S?tag=sonline02-20",
-    "name_en": "Clinique All About Eyes"
-   },
-   {
-    "asin": "B0D4Z9C562",
-    "name": "Casque Bose QuietComfort",
-    "image": "https://m.media-amazon.com/images/I/61C5t1ltM5L.jpg",
-    "price": 249.0,
-    "score": 81,
-    "link": "https://amazon.ca/dp/B0D4Z9C562?tag=sonline02-20",
-    "name_en": "Bose QuietComfort Headphones"
-   },
-   {
-    "asin": "B0FXBQ3KX1",
-    "name": "Thermomètre CHEF iQ Sense",
-    "image": "https://m.media-amazon.com/images/I/71VFU+OqZhL.jpg",
-    "price": 119.99,
-    "score": 81,
-    "link": "https://amazon.ca/dp/B0FXBQ3KX1?tag=sonline02-20",
-    "name_en": "CHEF iQ Sense Thermometer"
-   },
-   {
-    "asin": "B07DW24178",
-    "name": "Draps flanelle Laura Ashley",
-    "image": "https://m.media-amazon.com/images/I/91Sm7ZatwmL.jpg",
-    "price": 51.97,
-    "score": 81,
-    "link": "https://amazon.ca/dp/B07DW24178?tag=sonline02-20",
-    "name_en": "Laura Ashley Flannel Sheets"
-   }
-  ]
- }
+ "recap": null
 }

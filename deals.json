@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T11:51:58-05:00",
+ "updated": "2026-12-07T12:02:04-05:00",
  "deals": [
+  {
+   "asin": "B09Y8TLP25",
+   "name": "Caméra Tapo C210P2",
+   "title": "Tapo 2K Pan/Tilt Indoor Pet Camera, No Subscription, C210P2",
+   "image": "https://m.media-amazon.com/images/I/61IguFsXdIL.jpg",
+   "price": 29.99,
+   "amazon_drop": null,
+   "rating": 4.5,
+   "reviews": 11179,
+   "score": 79,
+   "ends": null,
+   "gift": [
+    "maison"
+   ],
+   "name_en": "Tapo C210P2 Pet Camera",
+   "type": "Caméra intérieure pour animaux",
+   "type_en": "Indoor pet camera with pan and tilt",
+   "checked": "2026-12-07T12:01:59.080470-05:00",
+   "state": "ok",
+   "now_price": null,
+   "posted": "2026-12-07T12:01:59.080470-05:00",
+   "link": "https://amazon.ca/dp/B09Y8TLP25?tag=sonline02-20",
+   "dead": false
+  },
   {
    "asin": "B0CBRP47JR",
    "name": "Thermomètre GoveeLife WiFi",

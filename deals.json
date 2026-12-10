@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:04:18-05:00",
+ "updated": "2026-12-10T07:05:04-05:00",
  "deals": [
   {
    "asin": "B091FXWSGJ",
@@ -529,7 +529,7 @@
    "name_en": "GoveeLife WiFi Thermometer",
    "type": "Thermomètre-hygromètre Wi-Fi",
    "type_en": "WiFi thermometer hygrometer",
-   "checked": "2026-12-10T06:02:37-05:00",
+   "checked": "2026-12-10T07:05:03-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-07T11:51:49.468493-05:00",
@@ -553,7 +553,7 @@
    "name_en": "Ninja BN701C Blender",
    "type": "Mélangeur professionnel 1400W",
    "type_en": "Professional 1400W blender",
-   "checked": "2026-12-10T06:02:37-05:00",
+   "checked": "2026-12-10T07:05:03-05:00",
    "state": "up",
    "now_price": null,
    "posted": "2026-12-07T07:19:05.444849-05:00",
@@ -699,7 +699,7 @@
    "name_en": "Apple AirPods Max 2",
    "type": "Casque sans fil à arceau",
    "type_en": "Wireless over-ear headphones",
-   "checked": "2026-12-10T06:02:37-05:00",
+   "checked": "2026-12-10T07:05:03-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-05T09:46:49.772538-05:00",
@@ -795,7 +795,7 @@
    "name_en": "Fit & Fresh Metro Tote",
    "type": "Fourre-tout isotherme pour portable",
    "type_en": "Insulated quilted laptop tote bag",
-   "checked": "2026-12-10T06:02:37-05:00",
+   "checked": "2026-12-10T07:05:03-05:00",
    "state": "up",
    "now_price": null,
    "posted": "2026-12-03T21:18:11.470547-05:00",
@@ -820,7 +820,7 @@
    "name_en": "Bose QuietComfort Headphones",
    "type": "Casque sans fil à réduction de bruit",
    "type_en": "Wireless noise cancelling headphones",
-   "checked": "2026-12-10T06:02:37-05:00",
+   "checked": "2026-12-10T07:05:03-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-03T20:18:15.872050-05:00",
@@ -873,30 +873,6 @@
    "now_price": null,
    "posted": "2026-12-03T17:04:18.498369-05:00",
    "link": "https://amazon.ca/dp/B0FXBQ3KX1?tag=sonline02-20",
-   "dead": false
-  },
-  {
-   "asin": "B002SPYL7S",
-   "name": "Crème yeux Clinique 30ml",
-   "title": "Clinique All About Eyes Rich Eye Cream For Dark Circles With Hyaluronic Acid | Hydrating, Brightening + Depuffing, 30ml",
-   "image": "https://m.media-amazon.com/images/I/31r1uOmojbL.jpg",
-   "price": 57.4,
-   "amazon_drop": null,
-   "rating": 4.5,
-   "reviews": 4598,
-   "score": 83,
-   "ends": null,
-   "gift": [
-    "elle"
-   ],
-   "name_en": "Clinique All About Eyes",
-   "type": "Crème contour des yeux",
-   "type_en": "Eye cream for dark circles",
-   "checked": "2026-12-10T07:04:12-05:00",
-   "state": "ok",
-   "now_price": null,
-   "posted": "2026-12-03T07:04:26.680656-05:00",
-   "link": "https://amazon.ca/dp/B002SPYL7S?tag=sonline02-20",
    "dead": false
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:02:09-05:00",
+ "updated": "2026-12-11T00:17:09-05:00",
  "deals": [
   {
    "asin": "B091FXWSGJ",
@@ -779,55 +779,5 @@
    "dead": false
   }
  ],
- "recap": {
-  "kind": "am",
-  "at": "2026-12-10T10:02:27-05:00",
-  "items": [
-   {
-    "asin": "B003A5QPGU",
-    "name": "Sapin National Tree 7,5 pi",
-    "image": "https://m.media-amazon.com/images/I/81Px1RO7FoL.jpg",
-    "price": 47.6,
-    "score": 90,
-    "link": "https://amazon.ca/dp/B003A5QPGU?tag=sonline02-20",
-    "name_en": "National Tree Co. Spruce"
-   },
-   {
-    "asin": "B096N4478C",
-    "name": "DEWALT Séparateur poussière",
-    "image": "https://m.media-amazon.com/images/I/61xiZoGu6xS.jpg",
-    "price": 129.99,
-    "score": 83,
-    "link": "https://amazon.ca/dp/B096N4478C?tag=sonline02-20",
-    "name_en": "DEWALT Dust Separator"
-   },
-   {
-    "asin": "B0G2SYW75X",
-    "name": "LEGO Pokémon Venusaur Dresseur",
-    "image": "https://m.media-amazon.com/images/I/81O8cPvPcRL.jpg",
-    "price": 719.99,
-    "score": 82,
-    "link": "https://amazon.ca/dp/B0G2SYW75X?tag=sonline02-20",
-    "name_en": "LEGO Pokémon Venusaur 72153"
-   },
-   {
-    "asin": "B0866TP75L",
-    "name": "Nespresso Vertuo Next Blanc",
-    "image": "https://m.media-amazon.com/images/I/51K7nV-RGgL.jpg",
-    "price": 149.0,
-    "score": 76,
-    "link": "https://amazon.ca/dp/B0866TP75L?tag=sonline02-20",
-    "name_en": "Nespresso Vertuo Next"
-   },
-   {
-    "asin": "B0F1DBJD7N",
-    "name": "Samsung Galaxy Tab S10 FE",
-    "image": "https://m.media-amazon.com/images/I/512LnXw2b4L.jpg",
-    "price": 699.98,
-    "score": 75,
-    "link": "https://amazon.ca/dp/B0F1DBJD7N?tag=sonline02-20",
-    "name_en": "Samsung Galaxy Tab S10 FE"
-   }
-  ]
- }
+ "recap": null
 }

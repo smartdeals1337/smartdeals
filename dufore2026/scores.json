@@ -397,5 +397,14 @@
     ]
    }
   ]
- }
+ },
+ "gallery": [
+  {
+   "type": "photo",
+   "src": "gallery/the-field.jpg",
+   "thumb": "gallery/the-field-thumb.jpg",
+   "caption": "The Dufore Open 2026 field",
+   "wide": true
+  }
+ ]
 }

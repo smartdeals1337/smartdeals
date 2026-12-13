@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:18:16-05:00",
+ "updated": "2026-12-12T21:32:07-05:00",
  "deals": [
   {
    "asin": "B0F2LCBKVN",
@@ -89,7 +89,7 @@
    "name_en": "Shark SpeedStyle Dryer",
    "type": "Sèche-cheveux numérique",
    "type_en": "Digital hair dryer with concentrator",
-   "checked": "2026-12-12T20:17:29-05:00",
+   "checked": "2026-12-12T21:18:39-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-12T10:34:18.271197-05:00",
@@ -774,30 +774,6 @@
    "now_price": null,
    "posted": "2026-12-06T07:04:19.370521-05:00",
    "link": "https://amazon.ca/dp/B085WBM6GK?tag=sonline02-20",
-   "dead": false
-  },
-  {
-   "asin": "B0DFWJNR6P",
-   "name": "Crème Clinique Smart Lift",
-   "title": "Clinique Smart Clinical Repair Lifting Face + Neck Cream with Peptides + Hyaluronic Acid | Anti-Aging + Hydrating, 75ml",
-   "image": "https://m.media-amazon.com/images/I/315BsVjbeaL.jpg",
-   "price": 81.6,
-   "amazon_drop": null,
-   "rating": 4.5,
-   "reviews": 636,
-   "score": 86,
-   "ends": null,
-   "gift": [
-    "elle"
-   ],
-   "name_en": "Clinique Smart Clinical",
-   "type": "Crème anti-âge visage et cou",
-   "type_en": "Anti-aging face and neck cream",
-   "checked": "2026-12-12T21:18:06-05:00",
-   "state": "ok",
-   "now_price": null,
-   "posted": "2026-12-05T21:19:27.766401-05:00",
-   "link": "https://amazon.ca/dp/B0DFWJNR6P?tag=sonline02-20",
    "dead": false
   }
  ],

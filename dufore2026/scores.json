@@ -405,6 +405,14 @@
    "thumb": "gallery/the-field-thumb.jpg",
    "caption": "The Dufore Open 2026 field",
    "wide": true
+  },
+  {
+   "type": "photo",
+   "src": "gallery/on-the-cart.jpg",
+   "thumb": "gallery/on-the-cart-thumb.jpg",
+   "caption": "On the cart",
+   "wide": true,
+   "ratio": "4/3"
   }
  ]
 }

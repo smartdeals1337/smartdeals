@@ -1040,7 +1040,7 @@ tick();
       gl.innerHTML=ms.map(function(m,i){
         var vid=m.type==="video",th=vid?(m.poster||""):(m.thumb||m.src);
         var media=th?'<img src="'+esc(th)+'" alt="'+esc(m.caption||"")+'" loading="lazy">':'<div class="gi-blank"></div>';
-        return '<button type="button" class="gi'+(vid?' vid':'')+(m.wide?' wide':'')+'" data-i="'+i+'" aria-label="'+(vid?'Play video: ':'Open photo: ')+esc(m.caption||"")+'">'+media+(vid?'<b class="gi-play" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M19 14v20l17-10z"/></svg></b>':'')+'<span>'+esc(m.caption||"")+(m.round?'<em>Round '+m.round+'</em>':'')+'</span></button>'}).join("");
+        return '<button type="button" class="gi'+(vid?' vid':'')+(m.wide?' wide':'')+'"'+(m.ratio?' style="aspect-ratio:'+esc(m.ratio)+'"':'')+' data-i="'+i+'" aria-label="'+(vid?'Play video: ':'Open photo: ')+esc(m.caption||"")+'">'+media+(vid?'<b class="gi-play" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M19 14v20l17-10z"/></svg></b>':'')+'<span>'+esc(m.caption||"")+(m.round?'<em>Round '+m.round+'</em>':'')+'</span></button>'}).join("");
       window.__m=ms}
     // schedule
     var sc=document.getElementById("sched");

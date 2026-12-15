@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:48:31-05:00",
+ "updated": "2026-12-14T21:04:00-05:00",
  "deals": [
   {
    "asin": "B0842QDW95",
@@ -40,7 +40,7 @@
    "name_en": "Ninja Foodi Air Fry Oven",
    "type": "Four à air chaud 8-en-1",
    "type_en": "8-in-1 air fry countertop oven",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T11:33:08.087421-05:00",
@@ -62,7 +62,7 @@
    "name_en": "PAW Cozy Kitty Tent Bed",
    "type": "Lit igloo pour chat",
    "type_en": "Enclosed igloo cat bed",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T09:19:02.686930-05:00",
@@ -84,7 +84,7 @@
    "name_en": "Amazon Essentials 21\" Carry-On",
    "type": "Valise rigide de cabine",
    "type_en": "Hardside carry-on suitcase",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T07:03:59.248779-05:00",
@@ -179,7 +179,7 @@
    "name_en": "Bose QuietComfort Headph",
    "type": "Casque d'écoute sans fil antibruit",
    "type_en": "Wireless noise cancelling headphones",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-12T21:18:04.503813-05:00",
@@ -369,7 +369,7 @@
    "name_en": "National Tree Co. Spruce",
    "type": "Sapin de Noël artificiel",
    "type_en": "Artificial Christmas tree",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-09T21:34:12.315265-05:00",
@@ -553,7 +553,7 @@
    "name_en": "Mattel Hot Wheels Lambo",
    "type": "Kit de construction Lamborghini",
    "type_en": "Lamborghini Miura building kit",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-08T20:18:14.249494-05:00",
@@ -575,7 +575,7 @@
    "name_en": "Garmin inReach Mini 2",
    "type": "Communicateur satellite de poche",
    "type_en": "Handheld satellite communicator",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-08T19:18:11.505817-05:00",
@@ -623,7 +623,7 @@
    "name_en": "Clinique Even Better Concealer",
    "type": "Correcteur liquide avec gomme",
    "type_en": "Liquid concealer with eraser brush",
-   "checked": "2026-12-14T20:02:27-05:00",
+   "checked": "2026-12-14T21:03:56-05:00",
    "state": "up",
    "now_price": null,
    "posted": "2026-12-08T17:18:09.156845-05:00",
@@ -703,26 +703,44 @@
   }
  ],
  "recap": {
-  "kind": "am",
-  "at": "2026-12-14T10:02:18-05:00",
+  "kind": "pm",
+  "at": "2026-12-14T21:02:22-05:00",
   "items": [
    {
-    "asin": "B0CHXGY211",
-    "name": "Crème Clinique Smart 50ml",
-    "image": "https://m.media-amazon.com/images/I/71Z+2g3EWSL.jpg",
-    "price": 49.8,
-    "score": 86,
-    "link": "https://amazon.ca/dp/B0CHXGY211?tag=sonline02-20",
-    "name_en": "Clinique Smart Repair Cream"
+    "asin": "B00WMVUUXC",
+    "name": "Tente chat PAW bleu",
+    "image": "https://m.media-amazon.com/images/I/71nsHKfl2lL.jpg",
+    "price": 25.58,
+    "score": 79,
+    "link": "https://amazon.ca/dp/B00WMVUUXC?tag=sonline02-20",
+    "name_en": "PAW Cozy Kitty Tent Bed"
    },
    {
-    "asin": "B00JE36GLQ",
-    "name": "Presse Secura Inox 1L",
-    "image": "https://m.media-amazon.com/images/I/61xsbAfKgpL.jpg",
-    "price": 39.99,
-    "score": 81,
-    "link": "https://amazon.ca/dp/B00JE36GLQ?tag=sonline02-20",
-    "name_en": "Secura French Press 34oz"
+    "asin": "B07SCGY2H6",
+    "name": "Four Ninja Foodi 8-en-1",
+    "image": "https://m.media-amazon.com/images/I/81iQGSa1M4L.jpg",
+    "price": 159.98,
+    "score": 78,
+    "link": "https://amazon.ca/dp/B07SCGY2H6?tag=sonline02-20",
+    "name_en": "Ninja Foodi Air Fry Oven"
+   },
+   {
+    "asin": "B0842QDW95",
+    "name": "Scie à table DEWALT",
+    "image": "https://m.media-amazon.com/images/I/710Xv4skN2L.jpg",
+    "price": 358.0,
+    "score": 72,
+    "link": "https://amazon.ca/dp/B0842QDW95?tag=sonline02-20",
+    "name_en": "DEWALT Table Saw DWE7485"
+   },
+   {
+    "asin": "B071NJ24R9",
+    "name": "Valise Amazon Essentials",
+    "image": "https://m.media-amazon.com/images/I/71B-c4DyCSL.jpg",
+    "price": 63.67,
+    "score": 68,
+    "link": "https://amazon.ca/dp/B071NJ24R9?tag=sonline02-20",
+    "name_en": "Amazon Essentials 21\" Carry-On"
    }
   ]
  }

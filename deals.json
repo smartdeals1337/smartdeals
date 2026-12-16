@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:19:11-05:00",
+ "updated": "2026-12-16T09:19:55-05:00",
  "deals": [
   {
    "asin": "B014SIGVL6",
@@ -558,30 +558,6 @@
    "now_price": null,
    "posted": "2026-12-09T11:33:21.404589-05:00",
    "link": "https://amazon.ca/dp/B0B75TWQMD?tag=sonline02-20",
-   "dead": false
-  },
-  {
-   "asin": "B07N2SSGJB",
-   "name": "Gucci Guilty Pour Femme EDT",
-   "title": "Gucci Guilty Pour Femme 1.0 EDT L (117967)",
-   "image": "https://m.media-amazon.com/images/I/31oIYYVLpyL.jpg",
-   "price": 94.22,
-   "amazon_drop": null,
-   "rating": 4.6,
-   "reviews": 195,
-   "score": 84,
-   "ends": null,
-   "gift": [
-    "elle"
-   ],
-   "name_en": "Gucci Guilty Pour Femme",
-   "type": "Eau de toilette pour femme",
-   "type_en": "Women's eau de toilette perfume",
-   "checked": "2026-12-16T09:19:02-05:00",
-   "state": "out",
-   "now_price": null,
-   "posted": "2026-12-09T09:19:13.873060-05:00",
-   "link": "https://amazon.ca/dp/B07N2SSGJB?tag=sonline02-20",
    "dead": false
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:03:29-05:00",
+ "updated": "2026-12-15T21:32:25-05:00",
  "deals": [
   {
    "asin": "B0DDM7PFLW",
@@ -558,28 +558,6 @@
    "now_price": null,
    "posted": "2026-12-09T07:04:04.516600-05:00",
    "link": "https://amazon.ca/dp/B09N4S82J3?tag=sonline02-20",
-   "dead": false
-  },
-  {
-   "asin": "B0F6Y2CGLW",
-   "name": "Arrosoir Amazon Basics",
-   "title": "Amazon Basics, Watering Can, Black, 9.99 L Capacity",
-   "image": "https://m.media-amazon.com/images/I/31l+CJAPTHL.jpg",
-   "price": 20.99,
-   "amazon_drop": null,
-   "rating": 4.5,
-   "reviews": 285,
-   "score": 78,
-   "ends": null,
-   "gift": [],
-   "name_en": "Amazon Basics Watering Can",
-   "type": "Arrosoir de jardin noir",
-   "type_en": "Black garden watering can",
-   "checked": "2026-12-15T20:49:11-05:00",
-   "state": "ok",
-   "now_price": null,
-   "posted": "2026-12-08T21:18:04.439185-05:00",
-   "link": "https://amazon.ca/dp/B0F6Y2CGLW?tag=sonline02-20",
    "dead": false
   }
  ],

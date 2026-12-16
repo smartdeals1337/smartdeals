@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-16T14:02:32-05:00",
+ "updated": "2026-12-16T14:18:21-05:00",
  "deals": [
+  {
+   "asin": "B07H45VD89",
+   "name": "Batterie Milwaukee 48-11-1865",
+   "title": "Milwaukee Electric Tools 48-11-1865 Red Lithium High Output Battery Pack,",
+   "image": "https://m.media-amazon.com/images/I/412MYYm9l8L.jpg",
+   "price": 157.48,
+   "amazon_drop": 54,
+   "rating": 4.6,
+   "reviews": 92,
+   "score": 87,
+   "ends": null,
+   "gift": [],
+   "name_en": "Milwaukee 48-11-1865 Pack",
+   "type": "Batterie au lithium 18V",
+   "type_en": "18V lithium battery pack",
+   "checked": "2026-12-16T14:18:15.121934-05:00",
+   "state": "ok",
+   "now_price": null,
+   "posted": "2026-12-16T14:18:15.121934-05:00",
+   "link": "https://amazon.ca/dp/B07H45VD89?tag=sonline02-20",
+   "dead": false
+  },
   {
    "asin": "B0CXV5W24T",
    "name": "Gourde Contigo Streeterville",
@@ -534,30 +556,6 @@
    "now_price": null,
    "posted": "2026-12-09T16:33:28.930711-05:00",
    "link": "https://amazon.ca/dp/B0866TP75L?tag=sonline02-20",
-   "dead": false
-  },
-  {
-   "asin": "B0F1DBJD7N",
-   "name": "Samsung Galaxy Tab S10 FE",
-   "title": "Samsung Galaxy Tab S10 FE Silver 256GB (CAD Version)",
-   "image": "https://m.media-amazon.com/images/I/316ocywprVL.jpg",
-   "price": 699.98,
-   "amazon_drop": null,
-   "rating": 4.7,
-   "reviews": 360,
-   "score": 75,
-   "ends": null,
-   "gift": [
-    "ados"
-   ],
-   "name_en": "Samsung Galaxy Tab S10 FE",
-   "type": "Tablette avec stylet S Pen",
-   "type_en": "Samsung tablet with S Pen",
-   "checked": "2026-12-16T13:47:24-05:00",
-   "state": "out",
-   "now_price": null,
-   "posted": "2026-12-09T14:18:16.200833-05:00",
-   "link": "https://amazon.ca/dp/B0F1DBJD7N?tag=sonline02-20",
    "dead": false
   }
  ],

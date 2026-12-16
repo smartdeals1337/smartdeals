@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:49:17-05:00",
+ "updated": "2026-12-15T21:03:29-05:00",
  "deals": [
   {
    "asin": "B0DDM7PFLW",
@@ -86,7 +86,7 @@
    "name_en": "Ninja Foodi Air Fry Oven",
    "type": "Four à air chaud 8-en-1",
    "type_en": "8-in-1 air fry countertop oven",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T11:33:08.087421-05:00",
@@ -130,7 +130,7 @@
    "name_en": "Amazon Essentials 21\" Carry-On",
    "type": "Valise rigide de cabine",
    "type_en": "Hardside carry-on suitcase",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T07:03:59.248779-05:00",
@@ -178,7 +178,7 @@
    "name_en": "Secura French Press 34oz",
    "type": "Cafetière à piston inoxydable",
    "type_en": "Stainless steel French press",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-13T09:34:02.545176-05:00",
@@ -200,7 +200,7 @@
    "name_en": "DWVO 47.2in Christmas Cat Tree",
    "type": "Arbre à chat de Noël",
    "type_en": "Christmas cat tree",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-13T07:19:07.771863-05:00",
@@ -271,7 +271,7 @@
    "name_en": "Garmin Approach G80",
    "type": "GPS de golf à moniteur intégré",
    "type_en": "Golf GPS with launch monitor",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-12T16:04:12.754906-05:00",
@@ -295,7 +295,7 @@
    "name_en": "Shark SpeedStyle Dryer",
    "type": "Sèche-cheveux numérique",
    "type_en": "Digital hair dryer with concentrator",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-12T10:34:18.271197-05:00",
@@ -391,7 +391,7 @@
    "name_en": "LEGO Pokémon Venusaur 72153",
    "type": "Ensemble de construction LEGO Pokémon",
    "type_en": "LEGO Pokémon building set",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-09T22:33:36.361212-05:00",
@@ -553,7 +553,7 @@
    "name_en": "SwissGear Hardside 27-Inch",
    "type": "Valise rigide extensible",
    "type_en": "Expandable hardside rolling suitcase",
-   "checked": "2026-12-15T19:49:04-05:00",
+   "checked": "2026-12-15T20:49:40-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-09T07:04:04.516600-05:00",
@@ -584,44 +584,26 @@
   }
  ],
  "recap": {
-  "kind": "am",
-  "at": "2026-12-15T10:02:52-05:00",
+  "kind": "pm",
+  "at": "2026-12-15T21:02:15-05:00",
   "items": [
    {
-    "asin": "B07SCGY2H6",
-    "name": "Four Ninja Foodi Air Fry",
-    "image": "https://m.media-amazon.com/images/I/81iQGSa1M4L.jpg",
-    "price": 159.98,
-    "score": 79,
-    "link": "https://amazon.ca/dp/B07SCGY2H6?tag=sonline02-20",
-    "name_en": "Ninja Foodi Air Fry Oven"
+    "asin": "B0DDM7PFLW",
+    "name": "Caméra Garmin Dash Mini 3",
+    "image": "https://m.media-amazon.com/images/I/61Oe4tyWYnL.jpg",
+    "price": 139.99,
+    "score": 76,
+    "link": "https://amazon.ca/dp/B0DDM7PFLW?tag=sonline02-20",
+    "name_en": "Garmin Dash Cam Mini 3"
    },
    {
-    "asin": "B00WMVUUXC",
-    "name": "Lit chat PAW Cozy Igloo",
-    "image": "https://m.media-amazon.com/images/I/71nsHKfl2lL.jpg",
-    "price": 25.58,
-    "score": 79,
-    "link": "https://amazon.ca/dp/B00WMVUUXC?tag=sonline02-20",
-    "name_en": "PAW Cozy Kitty Tent Bed"
-   },
-   {
-    "asin": "B071NJ24R9",
-    "name": "Valise Amazon Essentials",
-    "image": "https://m.media-amazon.com/images/I/71B-c4DyCSL.jpg",
-    "price": 63.67,
-    "score": 73,
-    "link": "https://amazon.ca/dp/B071NJ24R9?tag=sonline02-20",
-    "name_en": "Amazon Essentials 21\" Carry-On"
-   },
-   {
-    "asin": "B0842QDW95",
-    "name": "Scie DEWALT DWE7485",
-    "image": "https://m.media-amazon.com/images/I/710Xv4skN2L.jpg",
-    "price": 358.0,
-    "score": 72,
-    "link": "https://amazon.ca/dp/B0842QDW95?tag=sonline02-20",
-    "name_en": "DEWALT Table Saw DWE7485"
+    "asin": "B0C2ZL7DN2",
+    "name": "Combo Greenworks 60V 4.0Ah",
+    "image": "https://m.media-amazon.com/images/I/61zcOvLlZTL.jpg",
+    "price": 300.99,
+    "score": 74,
+    "link": "https://amazon.ca/dp/B0C2ZL7DN2?tag=sonline02-20",
+    "name_en": "Greenworks 60V Combo Kit"
    }
   ]
  }

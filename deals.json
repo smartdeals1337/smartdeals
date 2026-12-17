@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:34:26-05:00",
+ "updated": "2026-12-17T10:04:10-05:00",
  "deals": [
   {
    "asin": "B07D21CWMV",
@@ -203,7 +203,7 @@
    "name_en": "Clinique Clarifying Lotion",
    "type": "Lotion exfoliante pour le visage",
    "type_en": "Exfoliating face toner",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "up",
    "now_price": null,
    "posted": "2026-12-16T07:04:02.540010-05:00",
@@ -295,7 +295,7 @@
    "name_en": "Ninja Foodi Air Fry Oven",
    "type": "Four à air chaud 8-en-1",
    "type_en": "8-in-1 air fry countertop oven",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T11:33:08.087421-05:00",
@@ -317,7 +317,7 @@
    "name_en": "PAW Cozy Kitty Tent Bed",
    "type": "Lit igloo pour chat",
    "type_en": "Enclosed igloo cat bed",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T09:19:02.686930-05:00",
@@ -339,7 +339,7 @@
    "name_en": "Amazon Essentials 21\" Carry-On",
    "type": "Valise rigide de cabine",
    "type_en": "Hardside carry-on suitcase",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-14T07:03:59.248779-05:00",
@@ -387,7 +387,7 @@
    "name_en": "Secura French Press 34oz",
    "type": "Cafetière à piston inoxydable",
    "type_en": "Stainless steel French press",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-13T09:34:02.545176-05:00",
@@ -434,7 +434,7 @@
    "name_en": "Bose QuietComfort Headph",
    "type": "Casque d'écoute sans fil antibruit",
    "type_en": "Wireless noise cancelling headphones",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-12T21:18:04.503813-05:00",
@@ -480,7 +480,7 @@
    "name_en": "Garmin Approach G80",
    "type": "GPS de golf à moniteur intégré",
    "type_en": "Golf GPS with launch monitor",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-12T16:04:12.754906-05:00",
@@ -504,7 +504,7 @@
    "name_en": "Shark SpeedStyle Dryer",
    "type": "Sèche-cheveux numérique",
    "type_en": "Digital hair dryer with concentrator",
-   "checked": "2026-12-17T08:47:23-05:00",
+   "checked": "2026-12-17T10:04:04-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-12T10:34:18.271197-05:00",
@@ -561,12 +561,21 @@
   }
  ],
  "recap": {
-  "kind": "pm",
-  "at": "2026-12-16T21:02:21-05:00",
+  "kind": "am",
+  "at": "2026-12-17T10:02:28-05:00",
   "items": [
    {
+    "asin": "B09YN1WSKG",
+    "name": "Moniteur Samsung 32\" FHD",
+    "image": "https://m.media-amazon.com/images/I/61SOdB7s9cL.jpg",
+    "price": 129.97,
+    "score": 80,
+    "link": "https://amazon.ca/dp/B09YN1WSKG?tag=sonline02-20",
+    "name_en": "Samsung 32\" FHD Monitor"
+   },
+   {
     "asin": "B0CXV5W24T",
-    "name": "Gourde Contigo Streeterville",
+    "name": "Gourde Contigo Reef",
     "image": "https://m.media-amazon.com/images/I/71uWSI1RU-L.jpg",
     "price": 24.43,
     "score": 78,
@@ -574,8 +583,17 @@
     "name_en": "Contigo Streeterville 40oz"
    },
    {
+    "asin": "B0863TXGM3",
+    "name": "Casque Sony WH-1000XM4",
+    "image": "https://m.media-amazon.com/images/I/61oqO1AMbdL.jpg",
+    "price": 268.99,
+    "score": 77,
+    "link": "https://amazon.ca/dp/B0863TXGM3?tag=sonline02-20",
+    "name_en": "Sony WH-1000XM4 Headphones"
+   },
+   {
     "asin": "B014SIGVL6",
-    "name": "Manteau Puppia Mountaineer II",
+    "name": "Manteau Puppia II Noir",
     "image": "https://m.media-amazon.com/images/I/617qpfQZNwS.jpg",
     "price": 37.91,
     "score": 76,

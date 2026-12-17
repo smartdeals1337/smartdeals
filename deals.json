@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:33:20-05:00",
+ "updated": "2026-12-16T21:47:07-05:00",
  "deals": [
   {
    "asin": "B09YN1WSKG",
@@ -42,7 +42,7 @@
    "name_en": "Philips Air Fryer 6.6QT",
    "type": "Friteuse à air avec fenêtre",
    "type_en": "Air fryer with cooking window",
-   "checked": "2026-12-16T20:33:20.389028-05:00",
+   "checked": "2026-12-16T21:33:43-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-16T20:33:20.389028-05:00",
@@ -534,30 +534,6 @@
    "now_price": null,
    "posted": "2026-12-09T22:33:36.361212-05:00",
    "link": "https://amazon.ca/dp/B0G2SYW75X?tag=sonline02-20",
-   "dead": false
-  },
-  {
-   "asin": "B003A5QPGU",
-   "name": "National Tree Sapin NVS",
-   "title": "National Tree Company 7.5 ft Unlit North Valley Spruce Artificial Christmas Tree, 1,346 Tips, Includes Stand, Green",
-   "image": "https://m.media-amazon.com/images/I/416HAjiyRtL.jpg",
-   "price": 47.6,
-   "amazon_drop": null,
-   "rating": 4.3,
-   "reviews": 7356,
-   "score": 90,
-   "ends": null,
-   "gift": [
-    "maison"
-   ],
-   "name_en": "National Tree Co. Spruce",
-   "type": "Sapin de Noël artificiel",
-   "type_en": "Artificial Christmas tree",
-   "checked": "2026-12-16T21:03:42-05:00",
-   "state": "out",
-   "now_price": null,
-   "posted": "2026-12-09T21:34:12.315265-05:00",
-   "link": "https://amazon.ca/dp/B003A5QPGU?tag=sonline02-20",
    "dead": false
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:48:59-05:00",
+ "updated": "2026-12-18T10:03:48-05:00",
  "deals": [
   {
    "asin": "B0BMTNXZZ8",
@@ -106,7 +106,7 @@
    "name_en": "MidWest Homes iCrate 1522",
    "type": "Cage pour chien avec accessoires",
    "type_en": "Dog crate kit with bed and bowls",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-17T09:34:17.036292-05:00",
@@ -130,7 +130,7 @@
    "name_en": "Shark SpeedStyle Dryer",
    "type": "Séchoir à cheveux ionique",
    "type_en": "Ionic hair dryer with styler",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-17T07:18:58.620520-05:00",
@@ -225,7 +225,7 @@
    "name_en": "Milwaukee 48-11-1865 Pack",
    "type": "Batterie au lithium 18V",
    "type_en": "18V lithium battery pack",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-16T14:18:15.121934-05:00",
@@ -247,7 +247,7 @@
    "name_en": "Contigo Streeterville 40oz",
    "type": "Gourde isotherme en inox",
    "type_en": "Insulated stainless steel tumbler",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-16T11:48:07.844376-05:00",
@@ -339,7 +339,7 @@
    "name_en": "Greenworks 60V Combo Kit",
    "type": "Coupe-bordure et souffleur sans fil",
    "type_en": "Cordless string trimmer and leaf blower",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-15T19:49:01.739275-05:00",
@@ -453,7 +453,7 @@
    "name_en": "Clinique Smart Repair Cream",
    "type": "Crème anti-âge visage et cou",
    "type_en": "Anti-aging face and neck cream",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-13T11:48:07.601477-05:00",
@@ -499,7 +499,7 @@
    "name_en": "DWVO 47.2in Christmas Cat Tree",
    "type": "Arbre à chat de Noël",
    "type_en": "Christmas cat tree",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-13T07:19:07.771863-05:00",
@@ -642,7 +642,7 @@
    "name_en": "Amazon Basics Kitchen Set",
    "type": "Cuisine jouet en bois avec accessoires",
    "type_en": "Wooden toy kitchen playset",
-   "checked": "2026-12-18T09:02:28-05:00",
+   "checked": "2026-12-18T10:03:44-05:00",
    "state": "up",
    "now_price": null,
    "posted": "2026-12-12T07:04:06.678887-05:00",
@@ -651,17 +651,26 @@
   }
  ],
  "recap": {
-  "kind": "pm",
-  "at": "2026-12-17T21:02:16-05:00",
+  "kind": "am",
+  "at": "2026-12-18T10:02:22-05:00",
   "items": [
    {
     "asin": "B07D21CWMV",
-    "name": "MidWest iCrate cage chien",
+    "name": "Cage iCrate MidWest 55cm",
     "image": "https://m.media-amazon.com/images/I/81CasVtP6yL.jpg",
     "price": 34.95,
     "score": 89,
     "link": "https://amazon.ca/dp/B07D21CWMV?tag=sonline02-20",
     "name_en": "MidWest Homes iCrate 1522"
+   },
+   {
+    "asin": "B07H1F6N2F",
+    "name": "Bouteille Brita isolée 26oz",
+    "image": "https://m.media-amazon.com/images/I/61VixaK2WrL.jpg",
+    "price": 32.55,
+    "score": 74,
+    "link": "https://amazon.ca/dp/B07H1F6N2F?tag=sonline02-20",
+    "name_en": "Brita Insulated Bottle"
    },
    {
     "asin": "B0D2YDC3TJ",

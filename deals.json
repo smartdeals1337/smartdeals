@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:47:37-05:00",
+ "updated": "2026-12-20T10:03:30-05:00",
  "deals": [
   {
    "asin": "B0881PDTSW",
@@ -178,7 +178,7 @@
    "name_en": "Brita Insulated Bottle",
    "type": "Gourde filtrante avec paille",
    "type_en": "Filtered water bottle with straw",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-17T22:18:04.462412-05:00",
@@ -248,7 +248,7 @@
    "name_en": "Shark SpeedStyle Dryer",
    "type": "Séchoir à cheveux ionique",
    "type_en": "Ionic hair dryer with styler",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-17T07:18:58.620520-05:00",
@@ -321,7 +321,7 @@
    "name_en": "Philips Air Fryer 6.6QT",
    "type": "Friteuse à air avec fenêtre",
    "type_en": "Air fryer with cooking window",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-16T20:33:20.389028-05:00",
@@ -365,7 +365,7 @@
    "name_en": "Contigo Streeterville 40oz",
    "type": "Gourde isotherme en inox",
    "type_en": "Insulated stainless steel tumbler",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "up",
    "now_price": null,
    "posted": "2026-12-16T11:48:07.844376-05:00",
@@ -435,7 +435,7 @@
    "name_en": "Garmin Dash Cam Mini 3",
    "type": "Caméra de bord compacte",
    "type_en": "Compact dash camera",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-15T20:49:08.615021-05:00",
@@ -457,7 +457,7 @@
    "name_en": "Greenworks 60V Combo Kit",
    "type": "Coupe-bordure et souffleur sans fil",
    "type_en": "Cordless string trimmer and leaf blower",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-15T19:49:01.739275-05:00",
@@ -547,7 +547,7 @@
    "name_en": "Amazon Essentials 21\" Carry-On",
    "type": "Valise rigide de cabine",
    "type_en": "Hardside carry-on suitcase",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-14T07:03:59.248779-05:00",
@@ -571,7 +571,7 @@
    "name_en": "Clinique Smart Repair Cream",
    "type": "Crème anti-âge visage et cou",
    "type_en": "Anti-aging face and neck cream",
-   "checked": "2026-12-20T09:02:29-05:00",
+   "checked": "2026-12-20T10:03:26-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-13T11:48:07.601477-05:00",
@@ -580,8 +580,8 @@
   }
  ],
  "recap": {
-  "kind": "pm",
-  "at": "2026-12-19T21:02:17-05:00",
+  "kind": "am",
+  "at": "2026-12-20T10:02:17-05:00",
   "items": [
    {
     "asin": "B0BJTTX24B",
@@ -594,7 +594,7 @@
    },
    {
     "asin": "B0GMRNQMNJ",
-    "name": "Shampooing Herbal Essences",
+    "name": "Herbal Essences Rose Hips",
     "image": "https://m.media-amazon.com/images/I/81w3xvhE3-L.jpg",
     "price": 19.79,
     "score": 83,

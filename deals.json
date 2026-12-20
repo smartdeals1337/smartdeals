@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:47:32-05:00",
+ "updated": "2026-12-19T21:03:27-05:00",
  "deals": [
   {
    "asin": "B0BJTTX24B",
@@ -66,7 +66,7 @@
    "name_en": "Dyson Airwrap i.d. Curly",
    "type": "Multi-styler et sécheur à cheveux",
    "type_en": "Multi-styler and hair dryer",
-   "checked": "2026-12-19T20:02:27-05:00",
+   "checked": "2026-12-19T21:03:25-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-18T13:03:17.218430-05:00",
@@ -389,7 +389,7 @@
    "name_en": "Garmin Dash Cam Mini 3",
    "type": "Caméra de bord compacte",
    "type_en": "Compact dash camera",
-   "checked": "2026-12-19T20:02:27-05:00",
+   "checked": "2026-12-19T21:03:25-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-15T20:49:08.615021-05:00",
@@ -411,7 +411,7 @@
    "name_en": "Greenworks 60V Combo Kit",
    "type": "Coupe-bordure et souffleur sans fil",
    "type_en": "Cordless string trimmer and leaf blower",
-   "checked": "2026-12-19T20:02:27-05:00",
+   "checked": "2026-12-19T21:03:25-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-15T19:49:01.739275-05:00",
@@ -605,26 +605,26 @@
   }
  ],
  "recap": {
-  "kind": "am",
-  "at": "2026-12-19T10:02:17-05:00",
+  "kind": "pm",
+  "at": "2026-12-19T21:02:17-05:00",
   "items": [
    {
-    "asin": "B07R72VCLT",
-    "name": "Valises SwissGear 7366",
-    "image": "https://m.media-amazon.com/images/I/71TJyakisjL.jpg",
-    "price": 264.0,
-    "score": 85,
-    "link": "https://amazon.ca/dp/B07R72VCLT?tag=sonline02-20",
-    "name_en": "SwissGear 3-Pc Luggage"
+    "asin": "B0BJTTX24B",
+    "name": "JBL Studio 620 Bois foncé",
+    "image": "https://m.media-amazon.com/images/I/61zWYsAJFkL.jpg",
+    "price": 499.98,
+    "score": 88,
+    "link": "https://amazon.ca/dp/B0BJTTX24B?tag=sonline02-20",
+    "name_en": "JBL Studio 620 Speakers"
    },
    {
-    "asin": "B0DXL2YBH5",
-    "name": "Dyson Airwrap i.d. Bouclé",
-    "image": "https://m.media-amazon.com/images/I/61eu8RUHzQL.jpg",
-    "price": 599.99,
-    "score": 79,
-    "link": "https://amazon.ca/dp/B0DXL2YBH5?tag=sonline02-20",
-    "name_en": "Dyson Airwrap i.d. Curly"
+    "asin": "B0GMRNQMNJ",
+    "name": "Shampooing Herbal Essences",
+    "image": "https://m.media-amazon.com/images/I/81w3xvhE3-L.jpg",
+    "price": 19.79,
+    "score": 83,
+    "link": "https://amazon.ca/dp/B0GMRNQMNJ?tag=sonline02-20",
+    "name_en": "Herbal Essences Shampoo"
    }
   ]
  }

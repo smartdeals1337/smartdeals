@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:18:20-05:00",
+ "updated": "2026-12-21T17:19:04-05:00",
  "deals": [
   {
    "asin": "B00B3RDA9M",
@@ -43,8 +43,8 @@
    "name_en": "JBL Cove P1 White",
    "type": "Haut-parleur Bluetooth portatif",
    "type_en": "Portable Bluetooth speaker",
-   "checked": "2026-12-21T16:17:25-05:00",
-   "state": "ok",
+   "checked": "2026-12-21T17:19:03-05:00",
+   "state": "out",
    "now_price": null,
    "posted": "2026-12-21T15:03:12.605499-05:00",
    "link": "https://amazon.ca/dp/B0H8WKNLWG?tag=sonline02-20",
@@ -279,7 +279,7 @@
    "name_en": "Herbal Essences Shampoo",
    "type": "Ensemble shampoing et revitalisant",
    "type_en": "Shampoo and conditioner set",
-   "checked": "2026-12-21T16:17:25-05:00",
+   "checked": "2026-12-21T17:19:03-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-19T13:19:11.372432-05:00",
@@ -303,7 +303,7 @@
    "name_en": "Dyson Airwrap i.d. Curly",
    "type": "Multi-styler et sécheur à cheveux",
    "type_en": "Multi-styler and hair dryer",
-   "checked": "2026-12-21T16:17:25-05:00",
+   "checked": "2026-12-21T17:19:03-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-18T13:03:17.218430-05:00",

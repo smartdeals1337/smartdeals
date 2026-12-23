@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:32:25-05:00",
+ "updated": "2026-12-23T00:17:08-05:00",
  "deals": [
   {
    "asin": "B0DK63DZXF",
@@ -91,7 +91,7 @@
    "name_en": "Clinique Moisturizing Gel",
    "type": "Gel hydratant sans huile",
    "type_en": "Oil-free gel face moisturizer",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-21T17:18:09.476997-05:00",
@@ -116,7 +116,7 @@
    "name_en": "JBL Cove P1 White",
    "type": "Haut-parleur Bluetooth portatif",
    "type_en": "Portable Bluetooth speaker",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-21T15:03:12.605499-05:00",
@@ -140,7 +140,7 @@
    "name_en": "Ninja Drip Coffee Maker",
    "type": "Cafetière filtre et dosettes K-Cup",
    "type_en": "Drip and K-Cup pod coffee maker",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-21T11:49:21.080650-05:00",
@@ -328,7 +328,7 @@
    "name_en": "JBL Studio 620 Speakers",
    "type": "Haut-parleurs de tablette",
    "type_en": "Pair of bookshelf speakers",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-19T13:49:04.288861-05:00",
@@ -398,7 +398,7 @@
    "name_en": "IRIS USA Cat Litter Box",
    "type": "Bac à litière à couvercle",
    "type_en": "Covered top-entry cat litter box",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-18T09:48:51.575962-05:00",
@@ -488,7 +488,7 @@
    "name_en": "MidWest Homes iCrate 1522",
    "type": "Cage pour chien avec accessoires",
    "type_en": "Dog crate kit with bed and bowls",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "up",
    "now_price": null,
    "posted": "2026-12-17T09:34:17.036292-05:00",
@@ -561,7 +561,7 @@
    "name_en": "Samsung 32\" FHD Monitor",
    "type": "Moniteur de jeu 32 pouces",
    "type_en": "32-inch gaming monitor",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-16T21:33:10.126841-05:00",
@@ -607,7 +607,7 @@
    "name_en": "Milwaukee 48-11-1865 Pack",
    "type": "Batterie au lithium 18V",
    "type_en": "18V lithium battery pack",
-   "checked": "2026-12-22T22:47:29-05:00",
+   "checked": "2026-12-22T23:47:29-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-16T14:18:15.121934-05:00",
@@ -683,28 +683,5 @@
    "dead": false
   }
  ],
- "recap": {
-  "kind": "am",
-  "at": "2026-12-22T10:02:25-05:00",
-  "items": [
-   {
-    "asin": "B016C6EOO8",
-    "name": "Tapis absorbants Amazon",
-    "image": "https://m.media-amazon.com/images/I/616zvdYtGeL.jpg",
-    "price": 27.89,
-    "score": 81,
-    "link": "https://amazon.ca/dp/B016C6EOO8?tag=sonline02-20",
-    "name_en": "Amazon Basics Puppy Pads"
-   },
-   {
-    "asin": "B0CYTKT421",
-    "name": "Sac à dos adidas Stadium",
-    "image": "https://m.media-amazon.com/images/I/81KTfweTXkL.jpg",
-    "price": 39.2,
-    "score": 76,
-    "link": "https://amazon.ca/dp/B0CYTKT421?tag=sonline02-20",
-    "name_en": "adidas Stadium 4 Backpack"
-   }
-  ]
- }
+ "recap": null
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:02:34-05:00",
+ "updated": "2026-12-25T13:17:30-05:00",
  "deals": [
   {
    "asin": "B09XS3BPZH",
@@ -708,30 +708,6 @@
    "now_price": null,
    "posted": "2026-12-19T13:19:11.372432-05:00",
    "link": "https://amazon.ca/dp/B0GMRNQMNJ?tag=sonline02-20",
-   "dead": false
-  },
-  {
-   "asin": "B0DXL2YBH5",
-   "name": "Dyson Airwrap i.d. Curly",
-   "title": "Dyson Airwrap i.d.™ multi-styler and dryer Curly+Coily in (Jasper plum)",
-   "image": "https://m.media-amazon.com/images/I/31+XXEH3VeL.jpg",
-   "price": 599.99,
-   "amazon_drop": null,
-   "rating": 4.5,
-   "reviews": 5,
-   "score": 79,
-   "ends": null,
-   "gift": [
-    "elle"
-   ],
-   "name_en": "Dyson Airwrap i.d. Curly",
-   "type": "Multi-styler et sécheur à cheveux",
-   "type_en": "Multi-styler and hair dryer",
-   "checked": "2026-12-25T12:47:36-05:00",
-   "state": "ok",
-   "now_price": null,
-   "posted": "2026-12-18T13:03:17.218430-05:00",
-   "link": "https://amazon.ca/dp/B0DXL2YBH5?tag=sonline02-20",
    "dead": false
   }
  ],

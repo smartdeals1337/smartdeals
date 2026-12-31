@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:47:35-05:00",
+ "updated": "2026-12-31T10:04:14-05:00",
  "deals": [
   {
    "asin": "B0GSC6924G",
@@ -18,7 +18,7 @@
    "name_en": "Samsung 55\" M70H Mini LED TV",
    "type": "Téléviseur Mini LED 4K intelligent",
    "type_en": "55-inch Mini LED 4K smart TV",
-   "checked": "2026-12-31T08:17:29-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-31T07:03:58.921639-05:00",
@@ -42,7 +42,7 @@
    "name_en": "Cotopaxi Tasra 16L Pack",
    "type": "Sac à dos de 16L",
    "type_en": "16L backpack",
-   "checked": "2026-12-31T08:17:29-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-30T21:48:09.593440-05:00",
@@ -139,7 +139,7 @@
    "name_en": "Yes4All Neoprene Dumbbell",
    "type": "Haltères en néoprène",
    "type_en": "Neoprene hand weights",
-   "checked": "2026-12-31T08:32:26-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-30T16:03:07.402528-05:00",
@@ -185,7 +185,7 @@
    "name_en": "Hill's Science Diet Dog Food",
    "type": "Nourriture sèche pour chien",
    "type_en": "Dry dog food",
-   "checked": "2026-12-31T08:17:29-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-30T09:18:56.954047-05:00",
@@ -231,7 +231,7 @@
    "name_en": "Worx WG930.2 20V Combo",
    "type": "Coupe-herbe et souffleur sans fil",
    "type_en": "Cordless string trimmer and leaf blower",
-   "checked": "2026-12-31T08:32:26-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-29T21:33:09.189115-05:00",
@@ -800,7 +800,7 @@
    "name_en": "SWISSGEAR Sion 3-Pc Luggage",
    "type": "Ensemble de 3 valises",
    "type_en": "3-piece softside luggage set",
-   "checked": "2026-12-31T08:32:26-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-26T13:18:11.610106-05:00",
@@ -822,7 +822,7 @@
    "name_en": "Arctic Zone Titan Cooler",
    "type": "Glacière rigide 48 canettes",
    "type_en": "Hard-sided 48-can cooler",
-   "checked": "2026-12-31T08:32:26-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "out",
    "now_price": null,
    "posted": "2026-12-26T12:18:14.044878-05:00",
@@ -1008,7 +1008,7 @@
    "name_en": "Shark PowerLite BU1621C",
    "type": "Aspirateur-balai sans fil",
    "type_en": "Cordless stick vacuum",
-   "checked": "2026-12-31T08:17:29-05:00",
+   "checked": "2026-12-31T10:04:08-05:00",
    "state": "ok",
    "now_price": null,
    "posted": "2026-12-25T16:03:12.961050-05:00",
@@ -1203,8 +1203,8 @@
   }
  ],
  "recap": {
-  "kind": "pm",
-  "at": "2026-12-30T21:02:26-05:00",
+  "kind": "am",
+  "at": "2026-12-31T10:02:28-05:00",
   "items": [
    {
     "asin": "B0G2SYM4P3",
@@ -1225,8 +1225,17 @@
     "name_en": "Hill's Science Diet Dog Food"
    },
    {
+    "asin": "B0FDX57VH8",
+    "name": "Sac à dos Cotopaxi Tasra 16L",
+    "image": "https://m.media-amazon.com/images/I/912zxqrfOmL.jpg",
+    "price": 112.49,
+    "score": 77,
+    "link": "https://amazon.ca/dp/B0FDX57VH8?tag=sonline02-20",
+    "name_en": "Cotopaxi Tasra 16L Pack"
+   },
+   {
     "asin": "B0D2GZ9V3Q",
-    "name": "Abbott Bougie LED verte",
+    "name": "Chandelle DEL Abbott Verte",
     "image": "https://m.media-amazon.com/images/I/61uhgSASdGL.jpg",
     "price": 25.0,
     "score": 76,
@@ -1235,7 +1244,7 @@
    },
    {
     "asin": "B07B8P9JTQ",
-    "name": "Keurig K-Elite Cafetière K-Cup",
+    "name": "Cafetière Keurig K-Elite",
     "image": "https://m.media-amazon.com/images/I/71+L-yQZSvL.jpg",
     "price": 178.48,
     "score": 74,
